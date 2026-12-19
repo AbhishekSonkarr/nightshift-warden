@@ -1,0 +1,18 @@
+{
+  "name": "nightshift-warden",
+  "version": "0.1.0",
+  "description": "An autonomous Omega + SonarQube Cloud + Tirion agent team that patrols code quality overnight and leaves a morning handover report.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.4.2"
+  }
+}

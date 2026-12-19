@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+
+# Environment & secrets (NEVER commit these)
+.env
+.env.*
+!.env.example
+
+# Local Omega runtime internals
+.omega/*
+!.omega/first-run.json
+!.omega/first-run-evidence.json
+!.omega/framework/
+
+# Temporary runtime files
+state/*.tmp
+state/*.lock
+*.log
+!runs/night-shift.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
