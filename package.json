@@ -7,12 +7,15 @@
   "private": true,
   "scripts": {
     "start": "node src/index.js",
-    "check": "node --check src/index.js"
+    "check": "for f in $(find src -type f -name '*.js'); do node --check \"$f\" || exit 1; done"
   },
   "engines": {
     "node": ">=20"
   },
   "dependencies": {
-    "@future-agi/omega-core": "1.4.2"
+    "@future-agi/omega-core": "^1.4.2",
+    "@future-agi/omega-memory": "^1.8.3",
+    "@future-agi/omega-sdk": "^1.8.3",
+    "dotenv": "^16.6.1"
   }
 }
