@@ -1,6 +1,7 @@
 import { logEvent } from './helpers/logger.js';
 import { loadCheckpoint, saveCheckpoint } from './helpers/checkpoint.js';
 import fs from 'fs';
+import path from 'path';
 import { execFileSync } from 'child_process';
 
 // Generate a remediation diff/patch (mock implementation)
@@ -36,6 +37,7 @@ function updateMorningReport() {
   md += `## Needs Human (${needsHuman.length})\n`;
   md += needsHuman.length ? needsHuman.map(i => `- ${i.key}: ${i.rule} — ${i.message}`).join('\n') : 'None';
   md += '\n';
+  fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, md, 'utf8');
 }
 

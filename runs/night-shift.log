@@ -1,0 +1,1194 @@
+[2026-12-22T14:21:41.514Z] Nightshift starting cycle 1 of 360
+[2026-12-22T14:21:41.515Z] Scout & Triage: Starting cycle
+[2026-12-22T14:21:44.460Z] Quality Gate status: OK
+[2026-12-22T14:21:44.460Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T14:21:44.464Z] Fixer & Reporter: Cycle start
+[2026-12-22T14:21:44.464Z] Error in nightshift run: updateMorningReport is not defined
+[2026-12-22T14:22:03.886Z] Nightshift received SIGINT. Shutting down after this cycle.
+[2026-12-22T14:22:03.886Z] Nightshift received SIGINT. Shutting down after this cycle.
+[2026-12-22T14:22:06.558Z] Nightshift received SIGINT. Shutting down after this cycle.
+[2026-12-22T14:22:06.558Z] Nightshift received SIGINT. Shutting down after this cycle.
+[2026-12-22T14:22:19.751Z] Nightshift received SIGINT. Shutting down after this cycle.
+[2026-12-22T14:22:19.751Z] Nightshift received SIGINT. Shutting down after this cycle.
+[2026-12-22T14:37:34.524Z] Nightshift starting cycle 1 of 360
+[2026-12-22T14:37:34.524Z] Scout & Triage: Starting cycle
+[2026-12-22T14:37:36.296Z] Quality Gate status: OK
+[2026-12-22T14:37:36.296Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T14:37:36.301Z] Fixer & Reporter: Cycle start
+[2026-12-22T14:37:36.301Z] Fixer & Reporter: Cycle complete
+[2026-12-22T14:37:36.301Z] Cycle complete: agents finished run.
+[2026-12-22T14:38:05.363Z] Nightshift received SIGINT. Exiting immediately.
+[2026-12-22T14:38:05.363Z] Nightshift exiting.
+[2026-12-22T14:38:23.740Z] Nightshift starting cycle 2 of 360
+[2026-12-22T14:38:23.740Z] Scout & Triage: Starting cycle
+[2026-12-22T14:38:25.164Z] Quality Gate status: OK
+[2026-12-22T14:38:25.164Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T14:38:25.168Z] Fixer & Reporter: Cycle start
+[2026-12-22T14:38:25.168Z] Fixer & Reporter: Cycle complete
+[2026-12-22T14:38:25.169Z] Cycle complete: agents finished run.
+[2026-12-22T14:39:03.341Z] Nightshift received SIGINT. Exiting immediately.
+[2026-12-22T14:39:03.341Z] Nightshift exiting.
+[2026-12-22T14:50:07.611Z] Nightshift starting cycle 3 of 360
+[2026-12-22T14:50:07.612Z] Scout & Triage: Starting cycle
+[2026-12-22T14:50:09.060Z] Quality Gate status: OK
+[2026-12-22T14:50:09.060Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T14:50:09.065Z] Fixer & Reporter: Cycle start
+[2026-12-22T14:50:09.065Z] Fixer & Reporter: Cycle complete
+[2026-12-22T14:50:09.066Z] Cycle complete: agents finished run.
+[2026-12-22T14:51:09.066Z] Nightshift starting cycle 4 of 360
+[2026-12-22T14:51:09.067Z] Scout & Triage: Starting cycle
+[2026-12-22T14:51:11.214Z] Quality Gate status: OK
+[2026-12-22T14:51:11.214Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T14:51:11.215Z] Fixer & Reporter: Cycle start
+[2026-12-22T14:51:11.215Z] Fixer & Reporter: Cycle complete
+[2026-12-22T14:51:11.216Z] Cycle complete: agents finished run.
+[2026-12-22T14:52:11.216Z] Nightshift starting cycle 5 of 360
+[2026-12-22T14:52:11.216Z] Scout & Triage: Starting cycle
+[2026-12-22T14:52:12.870Z] Quality Gate status: OK
+[2026-12-22T14:52:12.871Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T14:52:12.871Z] Fixer & Reporter: Cycle start
+[2026-12-22T14:52:12.871Z] Fixer & Reporter: Cycle complete
+[2026-12-22T14:52:12.871Z] Cycle complete: agents finished run.
+[2026-12-22T14:53:12.872Z] Nightshift starting cycle 6 of 360
+[2026-12-22T14:53:12.872Z] Scout & Triage: Starting cycle
+[2026-12-22T14:53:14.307Z] Quality Gate status: OK
+[2026-12-22T14:53:14.307Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T14:53:14.308Z] Fixer & Reporter: Cycle start
+[2026-12-22T14:53:14.308Z] Fixer & Reporter: Cycle complete
+[2026-12-22T14:53:14.309Z] Cycle complete: agents finished run.
+[2026-12-22T14:54:14.309Z] Nightshift starting cycle 7 of 360
+[2026-12-22T14:54:14.309Z] Scout & Triage: Starting cycle
+[2026-12-22T14:54:16.253Z] Quality Gate status: OK
+[2026-12-22T14:54:16.253Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T14:54:16.254Z] Fixer & Reporter: Cycle start
+[2026-12-22T14:54:16.254Z] Fixer & Reporter: Cycle complete
+[2026-12-22T14:54:16.254Z] Cycle complete: agents finished run.
+[2026-12-22T14:55:16.255Z] Nightshift starting cycle 8 of 360
+[2026-12-22T14:55:16.255Z] Scout & Triage: Starting cycle
+[2026-12-22T14:55:27.117Z] Quality Gate status: OK
+[2026-12-22T14:55:27.117Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T14:55:27.118Z] Fixer & Reporter: Cycle start
+[2026-12-22T14:55:27.118Z] Fixer & Reporter: Cycle complete
+[2026-12-22T14:55:27.119Z] Cycle complete: agents finished run.
+[2026-12-22T14:56:27.121Z] Nightshift starting cycle 9 of 360
+[2026-12-22T14:56:27.121Z] Scout & Triage: Starting cycle
+[2026-12-22T14:56:32.763Z] Quality Gate status: OK
+[2026-12-22T14:56:32.763Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T14:56:32.764Z] Fixer & Reporter: Cycle start
+[2026-12-22T14:56:32.764Z] Fixer & Reporter: Cycle complete
+[2026-12-22T14:56:32.764Z] Cycle complete: agents finished run.
+[2026-12-22T14:57:32.765Z] Nightshift starting cycle 10 of 360
+[2026-12-22T14:57:32.765Z] Scout & Triage: Starting cycle
+[2026-12-22T14:57:34.071Z] Quality Gate status: OK
+[2026-12-22T14:57:34.071Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T14:57:34.071Z] Fixer & Reporter: Cycle start
+[2026-12-22T14:57:34.072Z] Fixer & Reporter: Cycle complete
+[2026-12-22T14:57:34.072Z] Cycle complete: agents finished run.
+[2026-12-22T14:58:34.073Z] Nightshift starting cycle 11 of 360
+[2026-12-22T14:58:34.073Z] Scout & Triage: Starting cycle
+[2026-12-22T14:58:35.850Z] Quality Gate status: OK
+[2026-12-22T14:58:35.850Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T14:58:35.850Z] Fixer & Reporter: Cycle start
+[2026-12-22T14:58:35.851Z] Fixer & Reporter: Cycle complete
+[2026-12-22T14:58:35.851Z] Cycle complete: agents finished run.
+[2026-12-22T14:59:35.852Z] Nightshift starting cycle 12 of 360
+[2026-12-22T14:59:35.852Z] Scout & Triage: Starting cycle
+[2026-12-22T14:59:37.092Z] Quality Gate status: OK
+[2026-12-22T14:59:37.092Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T14:59:37.093Z] Fixer & Reporter: Cycle start
+[2026-12-22T14:59:37.093Z] Fixer & Reporter: Cycle complete
+[2026-12-22T14:59:37.094Z] Cycle complete: agents finished run.
+[2026-12-22T15:00:37.094Z] Nightshift starting cycle 13 of 360
+[2026-12-22T15:00:37.095Z] Scout & Triage: Starting cycle
+[2026-12-22T15:00:40.482Z] Quality Gate status: OK
+[2026-12-22T15:00:40.482Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:00:40.483Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:00:40.483Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:00:40.483Z] Cycle complete: agents finished run.
+[2026-12-22T15:01:40.484Z] Nightshift starting cycle 14 of 360
+[2026-12-22T15:01:40.484Z] Scout & Triage: Starting cycle
+[2026-12-22T15:01:43.153Z] Quality Gate status: OK
+[2026-12-22T15:01:43.153Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:01:43.153Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:01:43.153Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:01:43.154Z] Cycle complete: agents finished run.
+[2026-12-22T15:02:43.156Z] Nightshift starting cycle 15 of 360
+[2026-12-22T15:02:43.156Z] Scout & Triage: Starting cycle
+[2026-12-22T15:02:44.399Z] Quality Gate status: OK
+[2026-12-22T15:02:44.399Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:02:44.399Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:02:44.400Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:02:44.400Z] Cycle complete: agents finished run.
+[2026-12-22T15:03:44.401Z] Nightshift starting cycle 16 of 360
+[2026-12-22T15:03:44.401Z] Scout & Triage: Starting cycle
+[2026-12-22T15:03:45.852Z] Quality Gate status: OK
+[2026-12-22T15:03:45.853Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:03:45.853Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:03:45.853Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:03:45.853Z] Cycle complete: agents finished run.
+[2026-12-22T15:04:45.855Z] Nightshift starting cycle 17 of 360
+[2026-12-22T15:04:45.855Z] Scout & Triage: Starting cycle
+[2026-12-22T15:04:47.066Z] Quality Gate status: OK
+[2026-12-22T15:04:47.066Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:04:47.067Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:04:47.067Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:04:47.067Z] Cycle complete: agents finished run.
+[2026-12-22T15:05:47.069Z] Nightshift starting cycle 18 of 360
+[2026-12-22T15:05:47.069Z] Scout & Triage: Starting cycle
+[2026-12-22T15:05:47.984Z] Quality Gate status: OK
+[2026-12-22T15:05:47.985Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:05:47.985Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:05:47.985Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:05:47.985Z] Cycle complete: agents finished run.
+[2026-12-22T15:06:47.987Z] Nightshift starting cycle 19 of 360
+[2026-12-22T15:06:47.987Z] Scout & Triage: Starting cycle
+[2026-12-22T15:06:48.907Z] Quality Gate status: OK
+[2026-12-22T15:06:48.907Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:06:48.907Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:06:48.908Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:06:48.908Z] Cycle complete: agents finished run.
+[2026-12-22T15:07:48.910Z] Nightshift starting cycle 20 of 360
+[2026-12-22T15:07:48.910Z] Scout & Triage: Starting cycle
+[2026-12-22T15:07:50.448Z] Quality Gate status: OK
+[2026-12-22T15:07:50.448Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:07:50.448Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:07:50.448Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:07:50.449Z] Cycle complete: agents finished run.
+[2026-12-22T15:08:50.449Z] Nightshift starting cycle 21 of 360
+[2026-12-22T15:08:50.449Z] Scout & Triage: Starting cycle
+[2026-12-22T15:08:51.577Z] Quality Gate status: OK
+[2026-12-22T15:08:51.577Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:08:51.577Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:08:51.578Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:08:51.578Z] Cycle complete: agents finished run.
+[2026-12-22T15:09:51.579Z] Nightshift starting cycle 22 of 360
+[2026-12-22T15:09:51.579Z] Scout & Triage: Starting cycle
+[2026-12-22T15:09:53.385Z] Quality Gate status: OK
+[2026-12-22T15:09:53.385Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:09:53.385Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:09:53.385Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:09:53.386Z] Cycle complete: agents finished run.
+[2026-12-22T15:10:53.387Z] Nightshift starting cycle 23 of 360
+[2026-12-22T15:10:53.387Z] Scout & Triage: Starting cycle
+[2026-12-22T15:10:55.580Z] Quality Gate status: OK
+[2026-12-22T15:10:55.580Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:10:55.581Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:10:55.581Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:10:55.581Z] Cycle complete: agents finished run.
+[2026-12-22T15:11:55.582Z] Nightshift starting cycle 24 of 360
+[2026-12-22T15:11:55.583Z] Scout & Triage: Starting cycle
+[2026-12-22T15:11:57.487Z] Quality Gate status: OK
+[2026-12-22T15:11:57.487Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:11:57.487Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:11:57.487Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:11:57.488Z] Cycle complete: agents finished run.
+[2026-12-22T15:12:57.488Z] Nightshift starting cycle 25 of 360
+[2026-12-22T15:12:57.488Z] Scout & Triage: Starting cycle
+[2026-12-22T15:12:59.382Z] Quality Gate status: OK
+[2026-12-22T15:12:59.382Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:12:59.382Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:12:59.382Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:12:59.383Z] Cycle complete: agents finished run.
+[2026-12-22T15:13:59.383Z] Nightshift starting cycle 26 of 360
+[2026-12-22T15:13:59.383Z] Scout & Triage: Starting cycle
+[2026-12-22T15:14:01.215Z] Quality Gate status: OK
+[2026-12-22T15:14:01.215Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:14:01.215Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:14:01.215Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:14:01.215Z] Cycle complete: agents finished run.
+[2026-12-22T15:15:01.216Z] Nightshift starting cycle 27 of 360
+[2026-12-22T15:15:01.216Z] Scout & Triage: Starting cycle
+[2026-12-22T15:15:02.573Z] Quality Gate status: OK
+[2026-12-22T15:15:02.573Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:15:02.574Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:15:02.574Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:15:02.574Z] Cycle complete: agents finished run.
+[2026-12-22T15:16:02.575Z] Nightshift starting cycle 28 of 360
+[2026-12-22T15:16:02.575Z] Scout & Triage: Starting cycle
+[2026-12-22T15:16:04.627Z] Quality Gate status: OK
+[2026-12-22T15:16:04.627Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:16:04.627Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:16:04.628Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:16:04.628Z] Cycle complete: agents finished run.
+[2026-12-22T15:17:04.628Z] Nightshift starting cycle 29 of 360
+[2026-12-22T15:17:04.628Z] Scout & Triage: Starting cycle
+[2026-12-22T15:17:05.658Z] Quality Gate status: OK
+[2026-12-22T15:17:05.658Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:17:05.659Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:17:05.659Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:17:05.659Z] Cycle complete: agents finished run.
+[2026-12-22T15:18:05.660Z] Nightshift starting cycle 30 of 360
+[2026-12-22T15:18:05.661Z] Scout & Triage: Starting cycle
+[2026-12-22T15:18:06.687Z] Quality Gate status: OK
+[2026-12-22T15:18:06.687Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:18:06.687Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:18:06.687Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:18:06.688Z] Cycle complete: agents finished run.
+[2026-12-22T15:19:06.689Z] Nightshift starting cycle 31 of 360
+[2026-12-22T15:19:06.689Z] Scout & Triage: Starting cycle
+[2026-12-22T15:19:07.821Z] Quality Gate status: OK
+[2026-12-22T15:19:07.821Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:19:07.822Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:19:07.822Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:19:07.822Z] Cycle complete: agents finished run.
+[2026-12-22T15:20:07.823Z] Nightshift starting cycle 32 of 360
+[2026-12-22T15:20:07.823Z] Scout & Triage: Starting cycle
+[2026-12-22T15:20:09.368Z] Quality Gate status: OK
+[2026-12-22T15:20:09.368Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:20:09.368Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:20:09.368Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:20:09.369Z] Cycle complete: agents finished run.
+[2026-12-22T15:21:09.369Z] Nightshift starting cycle 33 of 360
+[2026-12-22T15:21:09.370Z] Scout & Triage: Starting cycle
+[2026-12-22T15:21:10.705Z] Quality Gate status: OK
+[2026-12-22T15:21:10.705Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:21:10.705Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:21:10.705Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:21:10.706Z] Cycle complete: agents finished run.
+[2026-12-22T15:22:10.707Z] Nightshift starting cycle 34 of 360
+[2026-12-22T15:22:10.707Z] Scout & Triage: Starting cycle
+[2026-12-22T15:22:12.151Z] Quality Gate status: OK
+[2026-12-22T15:22:12.151Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T15:22:12.152Z] Fixer & Reporter: Cycle start
+[2026-12-22T15:22:12.152Z] Fixer & Reporter: Cycle complete
+[2026-12-22T15:22:12.152Z] Cycle complete: agents finished run.
+[2026-12-22T16:11:46.543Z] Nightshift starting cycle 35 of 360
+[2026-12-22T16:11:46.543Z] Scout & Triage: Starting cycle
+[2026-12-22T16:11:46.547Z] Error in nightshift run: fetch failed
+[2026-12-22T16:12:46.607Z] Nightshift starting cycle 36 of 360
+[2026-12-22T16:12:46.608Z] Scout & Triage: Starting cycle
+[2026-12-22T16:12:48.392Z] Quality Gate status: OK
+[2026-12-22T16:12:48.392Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:12:48.393Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:12:48.393Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:12:48.394Z] Cycle complete: agents finished run.
+[2026-12-22T16:13:48.394Z] Nightshift starting cycle 37 of 360
+[2026-12-22T16:13:48.394Z] Scout & Triage: Starting cycle
+[2026-12-22T16:13:50.546Z] Quality Gate status: OK
+[2026-12-22T16:13:50.546Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:13:50.547Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:13:50.547Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:13:50.547Z] Cycle complete: agents finished run.
+[2026-12-22T16:14:50.548Z] Nightshift starting cycle 38 of 360
+[2026-12-22T16:14:50.548Z] Scout & Triage: Starting cycle
+[2026-12-22T16:14:51.784Z] Quality Gate status: OK
+[2026-12-22T16:14:51.784Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:14:51.785Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:14:51.785Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:14:51.785Z] Cycle complete: agents finished run.
+[2026-12-22T16:15:51.785Z] Nightshift starting cycle 39 of 360
+[2026-12-22T16:15:51.785Z] Scout & Triage: Starting cycle
+[2026-12-22T16:16:02.276Z] Error in nightshift run: fetch failed
+[2026-12-22T16:17:02.335Z] Nightshift starting cycle 40 of 360
+[2026-12-22T16:17:02.335Z] Scout & Triage: Starting cycle
+[2026-12-22T16:17:12.797Z] Quality Gate status: OK
+[2026-12-22T16:17:12.797Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:17:12.797Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:17:12.798Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:17:12.798Z] Cycle complete: agents finished run.
+[2026-12-22T16:18:12.799Z] Nightshift starting cycle 41 of 360
+[2026-12-22T16:18:12.799Z] Scout & Triage: Starting cycle
+[2026-12-22T16:18:14.261Z] Quality Gate status: OK
+[2026-12-22T16:18:14.261Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:18:14.262Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:18:14.262Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:18:14.262Z] Cycle complete: agents finished run.
+[2026-12-22T16:19:14.263Z] Nightshift starting cycle 42 of 360
+[2026-12-22T16:19:14.263Z] Scout & Triage: Starting cycle
+[2026-12-22T16:19:24.755Z] Error in nightshift run: fetch failed
+[2026-12-22T16:20:24.788Z] Nightshift starting cycle 43 of 360
+[2026-12-22T16:20:24.788Z] Scout & Triage: Starting cycle
+[2026-12-22T16:20:35.281Z] Error in nightshift run: fetch failed
+[2026-12-22T16:21:35.340Z] Nightshift starting cycle 44 of 360
+[2026-12-22T16:21:35.340Z] Scout & Triage: Starting cycle
+[2026-12-22T16:21:36.526Z] Quality Gate status: OK
+[2026-12-22T16:21:36.527Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:21:36.527Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:21:36.527Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:21:36.528Z] Cycle complete: agents finished run.
+[2026-12-22T16:22:36.528Z] Nightshift starting cycle 45 of 360
+[2026-12-22T16:22:36.528Z] Scout & Triage: Starting cycle
+[2026-12-22T16:22:40.220Z] Quality Gate status: OK
+[2026-12-22T16:22:40.220Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:22:40.221Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:22:40.221Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:22:40.221Z] Cycle complete: agents finished run.
+[2026-12-22T16:23:40.223Z] Nightshift starting cycle 46 of 360
+[2026-12-22T16:23:40.223Z] Scout & Triage: Starting cycle
+[2026-12-22T16:23:54.042Z] Quality Gate status: OK
+[2026-12-22T16:23:54.043Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:23:54.043Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:23:54.043Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:23:54.043Z] Cycle complete: agents finished run.
+[2026-12-22T16:24:54.047Z] Nightshift starting cycle 47 of 360
+[2026-12-22T16:24:54.047Z] Scout & Triage: Starting cycle
+[2026-12-22T16:25:00.884Z] Quality Gate status: OK
+[2026-12-22T16:25:00.884Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:25:00.884Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:25:00.885Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:25:00.885Z] Cycle complete: agents finished run.
+[2026-12-22T16:26:00.886Z] Nightshift starting cycle 48 of 360
+[2026-12-22T16:26:00.886Z] Scout & Triage: Starting cycle
+[2026-12-22T16:26:08.175Z] Quality Gate status: OK
+[2026-12-22T16:26:08.175Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:26:08.175Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:26:08.176Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:26:08.176Z] Cycle complete: agents finished run.
+[2026-12-22T16:27:08.176Z] Nightshift starting cycle 49 of 360
+[2026-12-22T16:27:08.176Z] Scout & Triage: Starting cycle
+[2026-12-22T16:27:18.671Z] Error in nightshift run: fetch failed
+[2026-12-22T16:28:18.728Z] Nightshift starting cycle 50 of 360
+[2026-12-22T16:28:18.728Z] Scout & Triage: Starting cycle
+[2026-12-22T16:28:20.351Z] Triaged issue AaKek1fZZii3LOorjhFV: needs-human
+[2026-12-22T16:28:20.351Z] Triaged issue AaKek1gwZii3LOorjhFW: auto-fixable
+[2026-12-22T16:28:20.351Z] Triaged issue AaKek1gwZii3LOorjhFX: auto-fixable
+[2026-12-22T16:28:20.351Z] Triaged issue AaKek1gwZii3LOorjhFY: needs-human
+[2026-12-22T16:28:20.351Z] Triaged issue AaKek1gwZii3LOorjhFZ: needs-human
+[2026-12-22T16:28:20.608Z] Quality Gate status: ERROR
+[2026-12-22T16:28:20.608Z] Scout & Triage: Added 5 new items. Cycle complete.
+[2026-12-22T16:28:20.608Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:28:20.608Z] Starting fix for AaKek1gwZii3LOorjhFW
+[2026-12-22T16:28:20.609Z] Remediation for AaKek1gwZii3LOorjhFW: Patch for AaKek1gwZii3LOorjhFW [javascript:S7773] - Prefer `Number.parseInt` over `parseInt`.
+[2026-12-22T16:28:20.844Z] Fixed AaKek1gwZii3LOorjhFW
+[2026-12-22T16:28:20.844Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:28:20.844Z] Cycle complete: agents finished run.
+[2026-12-22T16:29:20.845Z] Nightshift starting cycle 51 of 360
+[2026-12-22T16:29:20.845Z] Scout & Triage: Starting cycle
+[2026-12-22T16:29:22.431Z] Quality Gate status: ERROR
+[2026-12-22T16:29:22.431Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:29:22.431Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:29:22.432Z] Starting fix for AaKek1gwZii3LOorjhFX
+[2026-12-22T16:29:22.432Z] Remediation for AaKek1gwZii3LOorjhFX: Patch for AaKek1gwZii3LOorjhFX [javascript:S7773] - Prefer `Number.parseInt` over `parseInt`.
+[2026-12-22T16:29:22.705Z] Fixed AaKek1gwZii3LOorjhFX
+[2026-12-22T16:29:22.706Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:29:22.706Z] Cycle complete: agents finished run.
+[2026-12-22T16:30:22.707Z] Nightshift starting cycle 52 of 360
+[2026-12-22T16:30:22.707Z] Scout & Triage: Starting cycle
+[2026-12-22T16:30:24.071Z] Quality Gate status: ERROR
+[2026-12-22T16:30:24.071Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:30:24.071Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:30:24.072Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:30:24.072Z] Cycle complete: agents finished run.
+[2026-12-22T16:31:24.072Z] Nightshift starting cycle 53 of 360
+[2026-12-22T16:31:24.072Z] Scout & Triage: Starting cycle
+[2026-12-22T16:31:25.930Z] Quality Gate status: ERROR
+[2026-12-22T16:31:25.930Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:31:25.930Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:31:25.930Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:31:25.931Z] Cycle complete: agents finished run.
+[2026-12-22T16:32:25.931Z] Nightshift starting cycle 54 of 360
+[2026-12-22T16:32:25.932Z] Scout & Triage: Starting cycle
+[2026-12-22T16:32:27.313Z] Quality Gate status: ERROR
+[2026-12-22T16:32:27.313Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:32:27.314Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:32:27.314Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:32:27.314Z] Cycle complete: agents finished run.
+[2026-12-22T16:33:27.315Z] Nightshift starting cycle 55 of 360
+[2026-12-22T16:33:27.315Z] Scout & Triage: Starting cycle
+[2026-12-22T16:33:28.570Z] Quality Gate status: ERROR
+[2026-12-22T16:33:28.570Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:33:28.571Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:33:28.571Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:33:28.571Z] Cycle complete: agents finished run.
+[2026-12-22T16:34:28.571Z] Nightshift starting cycle 56 of 360
+[2026-12-22T16:34:28.571Z] Scout & Triage: Starting cycle
+[2026-12-22T16:34:30.240Z] Quality Gate status: ERROR
+[2026-12-22T16:34:30.240Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:34:30.240Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:34:30.240Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:34:30.241Z] Cycle complete: agents finished run.
+[2026-12-22T16:35:30.241Z] Nightshift starting cycle 57 of 360
+[2026-12-22T16:35:30.241Z] Scout & Triage: Starting cycle
+[2026-12-22T16:35:40.966Z] Quality Gate status: ERROR
+[2026-12-22T16:35:40.966Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:35:40.967Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:35:40.967Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:35:40.967Z] Cycle complete: agents finished run.
+[2026-12-22T16:36:40.968Z] Nightshift starting cycle 58 of 360
+[2026-12-22T16:36:40.968Z] Scout & Triage: Starting cycle
+[2026-12-22T16:36:42.119Z] Quality Gate status: ERROR
+[2026-12-22T16:36:42.119Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:36:42.120Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:36:42.120Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:36:42.120Z] Cycle complete: agents finished run.
+[2026-12-22T16:37:42.121Z] Nightshift starting cycle 59 of 360
+[2026-12-22T16:37:42.121Z] Scout & Triage: Starting cycle
+[2026-12-22T16:37:43.606Z] Quality Gate status: ERROR
+[2026-12-22T16:37:43.606Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:37:43.606Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:37:43.607Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:37:43.607Z] Cycle complete: agents finished run.
+[2026-12-22T16:38:43.608Z] Nightshift starting cycle 60 of 360
+[2026-12-22T16:38:43.608Z] Scout & Triage: Starting cycle
+[2026-12-22T16:38:44.991Z] Quality Gate status: ERROR
+[2026-12-22T16:38:44.991Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:38:44.991Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:38:44.991Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:38:44.992Z] Cycle complete: agents finished run.
+[2026-12-22T16:39:44.992Z] Nightshift starting cycle 61 of 360
+[2026-12-22T16:39:44.992Z] Scout & Triage: Starting cycle
+[2026-12-22T16:39:55.481Z] Error in nightshift run: fetch failed
+[2026-12-22T16:40:55.541Z] Nightshift starting cycle 62 of 360
+[2026-12-22T16:40:55.541Z] Scout & Triage: Starting cycle
+[2026-12-22T16:41:02.971Z] Quality Gate status: ERROR
+[2026-12-22T16:41:02.971Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:41:02.972Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:41:02.972Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:41:02.972Z] Cycle complete: agents finished run.
+[2026-12-22T16:42:02.976Z] Nightshift starting cycle 63 of 360
+[2026-12-22T16:42:02.976Z] Scout & Triage: Starting cycle
+[2026-12-22T16:42:13.471Z] Error in nightshift run: fetch failed
+[2026-12-22T16:43:13.479Z] Nightshift starting cycle 64 of 360
+[2026-12-22T16:43:13.480Z] Scout & Triage: Starting cycle
+[2026-12-22T16:43:23.634Z] Error in nightshift run: fetch failed
+[2026-12-22T16:44:23.641Z] Nightshift starting cycle 65 of 360
+[2026-12-22T16:44:23.641Z] Scout & Triage: Starting cycle
+[2026-12-22T16:44:28.281Z] Quality Gate status: ERROR
+[2026-12-22T16:44:28.281Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:44:28.281Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:44:28.281Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:44:28.282Z] Cycle complete: agents finished run.
+[2026-12-22T16:45:28.282Z] Nightshift starting cycle 66 of 360
+[2026-12-22T16:45:28.282Z] Scout & Triage: Starting cycle
+[2026-12-22T16:45:29.762Z] Quality Gate status: ERROR
+[2026-12-22T16:45:29.762Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:45:29.762Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:45:29.763Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:45:29.763Z] Cycle complete: agents finished run.
+[2026-12-22T16:46:29.764Z] Nightshift starting cycle 67 of 360
+[2026-12-22T16:46:29.764Z] Scout & Triage: Starting cycle
+[2026-12-22T16:46:31.409Z] Quality Gate status: ERROR
+[2026-12-22T16:46:31.409Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:46:31.409Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:46:31.409Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:46:31.410Z] Cycle complete: agents finished run.
+[2026-12-22T16:47:31.410Z] Nightshift starting cycle 68 of 360
+[2026-12-22T16:47:31.410Z] Scout & Triage: Starting cycle
+[2026-12-22T16:47:33.092Z] Quality Gate status: ERROR
+[2026-12-22T16:47:33.092Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:47:33.092Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:47:33.093Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:47:33.093Z] Cycle complete: agents finished run.
+[2026-12-22T16:48:33.094Z] Nightshift starting cycle 69 of 360
+[2026-12-22T16:48:33.094Z] Scout & Triage: Starting cycle
+[2026-12-22T16:48:35.512Z] Quality Gate status: ERROR
+[2026-12-22T16:48:35.512Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:48:35.512Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:48:35.513Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:48:35.513Z] Cycle complete: agents finished run.
+[2026-12-22T16:49:35.513Z] Nightshift starting cycle 70 of 360
+[2026-12-22T16:49:35.513Z] Scout & Triage: Starting cycle
+[2026-12-22T16:49:37.018Z] Quality Gate status: ERROR
+[2026-12-22T16:49:37.018Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:49:37.018Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:49:37.018Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:49:37.019Z] Cycle complete: agents finished run.
+[2026-12-22T16:50:37.019Z] Nightshift starting cycle 71 of 360
+[2026-12-22T16:50:37.019Z] Scout & Triage: Starting cycle
+[2026-12-22T16:50:46.664Z] Error in nightshift run: fetch failed
+[2026-12-22T16:51:46.717Z] Nightshift starting cycle 72 of 360
+[2026-12-22T16:51:46.717Z] Scout & Triage: Starting cycle
+[2026-12-22T16:51:48.052Z] Quality Gate status: ERROR
+[2026-12-22T16:51:48.052Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:51:48.052Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:51:48.052Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:51:48.053Z] Cycle complete: agents finished run.
+[2026-12-22T16:52:48.053Z] Nightshift starting cycle 73 of 360
+[2026-12-22T16:52:48.053Z] Scout & Triage: Starting cycle
+[2026-12-22T16:52:49.999Z] Quality Gate status: ERROR
+[2026-12-22T16:52:49.999Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:52:49.999Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:52:49.999Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:52:50.000Z] Cycle complete: agents finished run.
+[2026-12-22T16:53:50.001Z] Nightshift starting cycle 74 of 360
+[2026-12-22T16:53:50.001Z] Scout & Triage: Starting cycle
+[2026-12-22T16:53:51.771Z] Quality Gate status: ERROR
+[2026-12-22T16:53:51.771Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:53:51.772Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:53:51.772Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:53:51.773Z] Cycle complete: agents finished run.
+[2026-12-22T16:54:51.772Z] Nightshift starting cycle 75 of 360
+[2026-12-22T16:54:51.772Z] Scout & Triage: Starting cycle
+[2026-12-22T16:54:53.587Z] Quality Gate status: ERROR
+[2026-12-22T16:54:53.587Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:54:53.587Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:54:53.587Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:54:53.588Z] Cycle complete: agents finished run.
+[2026-12-22T16:55:53.588Z] Nightshift starting cycle 76 of 360
+[2026-12-22T16:55:53.588Z] Scout & Triage: Starting cycle
+[2026-12-22T16:55:54.805Z] Quality Gate status: ERROR
+[2026-12-22T16:55:54.805Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:55:54.805Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:55:54.806Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:55:54.806Z] Cycle complete: agents finished run.
+[2026-12-22T16:56:54.807Z] Nightshift starting cycle 77 of 360
+[2026-12-22T16:56:54.807Z] Scout & Triage: Starting cycle
+[2026-12-22T16:57:00.061Z] Quality Gate status: ERROR
+[2026-12-22T16:57:00.061Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:57:00.062Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:57:00.062Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:57:00.062Z] Cycle complete: agents finished run.
+[2026-12-22T16:58:00.064Z] Nightshift starting cycle 78 of 360
+[2026-12-22T16:58:00.064Z] Scout & Triage: Starting cycle
+[2026-12-22T16:58:02.395Z] Quality Gate status: ERROR
+[2026-12-22T16:58:02.395Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:58:02.395Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:58:02.396Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:58:02.396Z] Cycle complete: agents finished run.
+[2026-12-22T16:59:02.398Z] Nightshift starting cycle 79 of 360
+[2026-12-22T16:59:02.398Z] Scout & Triage: Starting cycle
+[2026-12-22T16:59:03.615Z] Quality Gate status: ERROR
+[2026-12-22T16:59:03.615Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T16:59:03.615Z] Fixer & Reporter: Cycle start
+[2026-12-22T16:59:03.616Z] Fixer & Reporter: Cycle complete
+[2026-12-22T16:59:03.616Z] Cycle complete: agents finished run.
+[2026-12-22T17:00:03.617Z] Nightshift starting cycle 80 of 360
+[2026-12-22T17:00:03.617Z] Scout & Triage: Starting cycle
+[2026-12-22T17:00:04.799Z] Quality Gate status: ERROR
+[2026-12-22T17:00:04.799Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:00:04.799Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:00:04.800Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:00:04.800Z] Cycle complete: agents finished run.
+[2026-12-22T17:01:04.801Z] Nightshift starting cycle 81 of 360
+[2026-12-22T17:01:04.801Z] Scout & Triage: Starting cycle
+[2026-12-22T17:01:06.326Z] Quality Gate status: ERROR
+[2026-12-22T17:01:06.326Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:01:06.326Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:01:06.326Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:01:06.327Z] Cycle complete: agents finished run.
+[2026-12-22T17:02:06.327Z] Nightshift starting cycle 82 of 360
+[2026-12-22T17:02:06.327Z] Scout & Triage: Starting cycle
+[2026-12-22T17:02:07.594Z] Quality Gate status: ERROR
+[2026-12-22T17:02:07.594Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:02:07.594Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:02:07.595Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:02:07.595Z] Cycle complete: agents finished run.
+[2026-12-22T17:03:07.596Z] Nightshift starting cycle 83 of 360
+[2026-12-22T17:03:07.596Z] Scout & Triage: Starting cycle
+[2026-12-22T17:03:08.986Z] Quality Gate status: ERROR
+[2026-12-22T17:03:08.986Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:03:08.986Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:03:08.987Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:03:08.987Z] Cycle complete: agents finished run.
+[2026-12-22T17:04:08.989Z] Nightshift starting cycle 84 of 360
+[2026-12-22T17:04:08.989Z] Scout & Triage: Starting cycle
+[2026-12-22T17:04:10.360Z] Quality Gate status: ERROR
+[2026-12-22T17:04:10.360Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:04:10.360Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:04:10.361Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:04:10.361Z] Cycle complete: agents finished run.
+[2026-12-22T17:05:10.362Z] Nightshift starting cycle 85 of 360
+[2026-12-22T17:05:10.362Z] Scout & Triage: Starting cycle
+[2026-12-22T17:05:11.921Z] Quality Gate status: ERROR
+[2026-12-22T17:05:11.921Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:05:11.921Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:05:11.921Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:05:11.921Z] Cycle complete: agents finished run.
+[2026-12-22T17:06:11.922Z] Nightshift starting cycle 86 of 360
+[2026-12-22T17:06:11.922Z] Scout & Triage: Starting cycle
+[2026-12-22T17:06:13.362Z] Quality Gate status: ERROR
+[2026-12-22T17:06:13.362Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:06:13.363Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:06:13.363Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:06:13.363Z] Cycle complete: agents finished run.
+[2026-12-22T17:07:13.364Z] Nightshift starting cycle 87 of 360
+[2026-12-22T17:07:13.364Z] Scout & Triage: Starting cycle
+[2026-12-22T17:07:14.498Z] Quality Gate status: ERROR
+[2026-12-22T17:07:14.498Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:07:14.498Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:07:14.498Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:07:14.499Z] Cycle complete: agents finished run.
+[2026-12-22T17:08:14.499Z] Nightshift starting cycle 88 of 360
+[2026-12-22T17:08:14.499Z] Scout & Triage: Starting cycle
+[2026-12-22T17:08:15.742Z] Quality Gate status: ERROR
+[2026-12-22T17:08:15.742Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:08:15.743Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:08:15.743Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:08:15.744Z] Cycle complete: agents finished run.
+[2026-12-22T17:09:15.744Z] Nightshift starting cycle 89 of 360
+[2026-12-22T17:09:15.744Z] Scout & Triage: Starting cycle
+[2026-12-22T17:09:16.616Z] Quality Gate status: ERROR
+[2026-12-22T17:09:16.617Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:09:16.617Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:09:16.617Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:09:16.617Z] Cycle complete: agents finished run.
+[2026-12-22T17:10:16.618Z] Nightshift starting cycle 90 of 360
+[2026-12-22T17:10:16.618Z] Scout & Triage: Starting cycle
+[2026-12-22T17:10:17.897Z] Quality Gate status: ERROR
+[2026-12-22T17:10:17.897Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:10:17.897Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:10:17.897Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:10:17.898Z] Cycle complete: agents finished run.
+[2026-12-22T17:11:17.899Z] Nightshift starting cycle 91 of 360
+[2026-12-22T17:11:17.899Z] Scout & Triage: Starting cycle
+[2026-12-22T17:11:19.260Z] Quality Gate status: ERROR
+[2026-12-22T17:11:19.260Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:11:19.260Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:11:19.261Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:11:19.261Z] Cycle complete: agents finished run.
+[2026-12-22T17:12:19.262Z] Nightshift starting cycle 92 of 360
+[2026-12-22T17:12:19.262Z] Scout & Triage: Starting cycle
+[2026-12-22T17:12:20.397Z] Quality Gate status: ERROR
+[2026-12-22T17:12:20.397Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:12:20.397Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:12:20.398Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:12:20.398Z] Cycle complete: agents finished run.
+[2026-12-22T17:13:20.399Z] Nightshift starting cycle 93 of 360
+[2026-12-22T17:13:20.399Z] Scout & Triage: Starting cycle
+[2026-12-22T17:13:21.429Z] Quality Gate status: ERROR
+[2026-12-22T17:13:21.429Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:13:21.429Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:13:21.430Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:13:21.430Z] Cycle complete: agents finished run.
+[2026-12-22T17:14:21.431Z] Nightshift starting cycle 94 of 360
+[2026-12-22T17:14:21.431Z] Scout & Triage: Starting cycle
+[2026-12-22T17:14:22.390Z] Quality Gate status: ERROR
+[2026-12-22T17:14:22.390Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:14:22.391Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:14:22.391Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:14:22.391Z] Cycle complete: agents finished run.
+[2026-12-22T17:15:22.392Z] Nightshift starting cycle 95 of 360
+[2026-12-22T17:15:22.392Z] Scout & Triage: Starting cycle
+[2026-12-22T17:15:23.490Z] Quality Gate status: ERROR
+[2026-12-22T17:15:23.490Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:15:23.490Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:15:23.491Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:15:23.491Z] Cycle complete: agents finished run.
+[2026-12-22T17:16:23.493Z] Nightshift starting cycle 96 of 360
+[2026-12-22T17:16:23.493Z] Scout & Triage: Starting cycle
+[2026-12-22T17:16:24.728Z] Quality Gate status: ERROR
+[2026-12-22T17:16:24.728Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:16:24.729Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:16:24.729Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:16:24.729Z] Cycle complete: agents finished run.
+[2026-12-22T17:17:24.731Z] Nightshift starting cycle 97 of 360
+[2026-12-22T17:17:24.731Z] Scout & Triage: Starting cycle
+[2026-12-22T17:17:26.064Z] Quality Gate status: ERROR
+[2026-12-22T17:17:26.064Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:17:26.065Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:17:26.065Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:17:26.065Z] Cycle complete: agents finished run.
+[2026-12-22T17:18:26.066Z] Nightshift starting cycle 98 of 360
+[2026-12-22T17:18:26.066Z] Scout & Triage: Starting cycle
+[2026-12-22T17:18:27.635Z] Quality Gate status: ERROR
+[2026-12-22T17:18:27.635Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:18:27.635Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:18:27.636Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:18:27.636Z] Cycle complete: agents finished run.
+[2026-12-22T17:19:27.637Z] Nightshift starting cycle 99 of 360
+[2026-12-22T17:19:27.637Z] Scout & Triage: Starting cycle
+[2026-12-22T17:19:28.737Z] Quality Gate status: ERROR
+[2026-12-22T17:19:28.738Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:19:28.738Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:19:28.738Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:19:28.739Z] Cycle complete: agents finished run.
+[2026-12-22T17:20:28.739Z] Nightshift starting cycle 100 of 360
+[2026-12-22T17:20:28.739Z] Scout & Triage: Starting cycle
+[2026-12-22T17:20:30.075Z] Quality Gate status: ERROR
+[2026-12-22T17:20:30.075Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:20:30.076Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:20:30.076Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:20:30.076Z] Cycle complete: agents finished run.
+[2026-12-22T17:21:30.077Z] Nightshift starting cycle 101 of 360
+[2026-12-22T17:21:30.077Z] Scout & Triage: Starting cycle
+[2026-12-22T17:21:31.517Z] Quality Gate status: ERROR
+[2026-12-22T17:21:31.517Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:21:31.517Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:21:31.517Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:21:31.518Z] Cycle complete: agents finished run.
+[2026-12-22T17:22:31.519Z] Nightshift starting cycle 102 of 360
+[2026-12-22T17:22:31.519Z] Scout & Triage: Starting cycle
+[2026-12-22T17:22:33.132Z] Quality Gate status: ERROR
+[2026-12-22T17:22:33.132Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:22:33.132Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:22:33.132Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:22:33.133Z] Cycle complete: agents finished run.
+[2026-12-22T17:23:33.133Z] Nightshift starting cycle 103 of 360
+[2026-12-22T17:23:33.133Z] Scout & Triage: Starting cycle
+[2026-12-22T17:23:34.495Z] Quality Gate status: ERROR
+[2026-12-22T17:23:34.496Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:23:34.496Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:23:34.496Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:23:34.497Z] Cycle complete: agents finished run.
+[2026-12-22T17:24:34.498Z] Nightshift starting cycle 104 of 360
+[2026-12-22T17:24:34.498Z] Scout & Triage: Starting cycle
+[2026-12-22T17:24:35.837Z] Quality Gate status: ERROR
+[2026-12-22T17:24:35.837Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:24:35.837Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:24:35.837Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:24:35.837Z] Cycle complete: agents finished run.
+[2026-12-22T17:25:35.839Z] Nightshift starting cycle 105 of 360
+[2026-12-22T17:25:35.839Z] Scout & Triage: Starting cycle
+[2026-12-22T17:25:37.992Z] Quality Gate status: ERROR
+[2026-12-22T17:25:37.992Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:25:37.992Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:25:37.992Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:25:37.993Z] Cycle complete: agents finished run.
+[2026-12-22T17:26:37.994Z] Nightshift starting cycle 106 of 360
+[2026-12-22T17:26:37.994Z] Scout & Triage: Starting cycle
+[2026-12-22T17:26:39.007Z] Quality Gate status: ERROR
+[2026-12-22T17:26:39.007Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:26:39.007Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:26:39.007Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:26:39.008Z] Cycle complete: agents finished run.
+[2026-12-22T17:27:39.008Z] Nightshift starting cycle 107 of 360
+[2026-12-22T17:27:39.008Z] Scout & Triage: Starting cycle
+[2026-12-22T17:27:40.373Z] Quality Gate status: ERROR
+[2026-12-22T17:27:40.373Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:27:40.373Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:27:40.374Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:27:40.374Z] Cycle complete: agents finished run.
+[2026-12-22T17:28:40.375Z] Nightshift starting cycle 108 of 360
+[2026-12-22T17:28:40.375Z] Scout & Triage: Starting cycle
+[2026-12-22T17:28:42.012Z] Quality Gate status: ERROR
+[2026-12-22T17:28:42.012Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:28:42.013Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:28:42.013Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:28:42.013Z] Cycle complete: agents finished run.
+[2026-12-22T17:29:42.015Z] Nightshift starting cycle 109 of 360
+[2026-12-22T17:29:42.015Z] Scout & Triage: Starting cycle
+[2026-12-22T17:29:44.049Z] Quality Gate status: ERROR
+[2026-12-22T17:29:44.049Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:29:44.049Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:29:44.050Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:29:44.050Z] Cycle complete: agents finished run.
+[2026-12-22T17:30:44.051Z] Nightshift starting cycle 110 of 360
+[2026-12-22T17:30:44.051Z] Scout & Triage: Starting cycle
+[2026-12-22T17:30:45.710Z] Quality Gate status: ERROR
+[2026-12-22T17:30:45.710Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:30:45.710Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:30:45.711Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:30:45.711Z] Cycle complete: agents finished run.
+[2026-12-22T17:31:45.711Z] Nightshift starting cycle 111 of 360
+[2026-12-22T17:31:45.711Z] Scout & Triage: Starting cycle
+[2026-12-22T17:31:46.950Z] Quality Gate status: ERROR
+[2026-12-22T17:31:46.950Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:31:46.950Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:31:46.951Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:31:46.951Z] Cycle complete: agents finished run.
+[2026-12-22T17:32:46.952Z] Nightshift starting cycle 112 of 360
+[2026-12-22T17:32:46.952Z] Scout & Triage: Starting cycle
+[2026-12-22T17:32:47.814Z] Quality Gate status: ERROR
+[2026-12-22T17:32:47.814Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:32:47.815Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:32:47.815Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:32:47.816Z] Cycle complete: agents finished run.
+[2026-12-22T17:33:47.816Z] Nightshift starting cycle 113 of 360
+[2026-12-22T17:33:47.816Z] Scout & Triage: Starting cycle
+[2026-12-22T17:33:49.423Z] Quality Gate status: ERROR
+[2026-12-22T17:33:49.424Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:33:49.424Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:33:49.424Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:33:49.424Z] Cycle complete: agents finished run.
+[2026-12-22T17:34:49.426Z] Nightshift starting cycle 114 of 360
+[2026-12-22T17:34:49.426Z] Scout & Triage: Starting cycle
+[2026-12-22T17:34:50.655Z] Quality Gate status: ERROR
+[2026-12-22T17:34:50.655Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:34:50.655Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:34:50.656Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:34:50.656Z] Cycle complete: agents finished run.
+[2026-12-22T17:35:50.658Z] Nightshift starting cycle 115 of 360
+[2026-12-22T17:35:50.658Z] Scout & Triage: Starting cycle
+[2026-12-22T17:35:51.991Z] Quality Gate status: ERROR
+[2026-12-22T17:35:51.991Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:35:51.991Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:35:51.991Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:35:51.991Z] Cycle complete: agents finished run.
+[2026-12-22T17:36:51.992Z] Nightshift starting cycle 116 of 360
+[2026-12-22T17:36:51.992Z] Scout & Triage: Starting cycle
+[2026-12-22T17:36:53.225Z] Quality Gate status: ERROR
+[2026-12-22T17:36:53.225Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:36:53.226Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:36:53.226Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:36:53.226Z] Cycle complete: agents finished run.
+[2026-12-22T17:37:53.227Z] Nightshift starting cycle 117 of 360
+[2026-12-22T17:37:53.227Z] Scout & Triage: Starting cycle
+[2026-12-22T17:37:54.153Z] Quality Gate status: ERROR
+[2026-12-22T17:37:54.153Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:37:54.153Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:37:54.154Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:37:54.154Z] Cycle complete: agents finished run.
+[2026-12-22T17:38:54.155Z] Nightshift starting cycle 118 of 360
+[2026-12-22T17:38:54.155Z] Scout & Triage: Starting cycle
+[2026-12-22T17:38:55.481Z] Quality Gate status: ERROR
+[2026-12-22T17:38:55.481Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:38:55.481Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:38:55.481Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:38:55.482Z] Cycle complete: agents finished run.
+[2026-12-22T17:39:55.482Z] Nightshift starting cycle 119 of 360
+[2026-12-22T17:39:55.482Z] Scout & Triage: Starting cycle
+[2026-12-22T17:39:57.344Z] Quality Gate status: ERROR
+[2026-12-22T17:39:57.344Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:39:57.345Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:39:57.345Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:39:57.345Z] Cycle complete: agents finished run.
+[2026-12-22T17:40:57.346Z] Nightshift starting cycle 120 of 360
+[2026-12-22T17:40:57.346Z] Scout & Triage: Starting cycle
+[2026-12-22T17:40:58.785Z] Quality Gate status: ERROR
+[2026-12-22T17:40:58.786Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:40:58.786Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:40:58.786Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:40:58.786Z] Cycle complete: agents finished run.
+[2026-12-22T17:41:58.787Z] Nightshift starting cycle 121 of 360
+[2026-12-22T17:41:58.787Z] Scout & Triage: Starting cycle
+[2026-12-22T17:41:59.923Z] Quality Gate status: ERROR
+[2026-12-22T17:41:59.924Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:41:59.924Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:41:59.924Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:41:59.924Z] Cycle complete: agents finished run.
+[2026-12-22T17:42:59.925Z] Nightshift starting cycle 122 of 360
+[2026-12-22T17:42:59.925Z] Scout & Triage: Starting cycle
+[2026-12-22T17:43:01.364Z] Quality Gate status: ERROR
+[2026-12-22T17:43:01.364Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:43:01.364Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:43:01.365Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:43:01.365Z] Cycle complete: agents finished run.
+[2026-12-22T17:44:01.366Z] Nightshift starting cycle 123 of 360
+[2026-12-22T17:44:01.366Z] Scout & Triage: Starting cycle
+[2026-12-22T17:44:02.698Z] Quality Gate status: ERROR
+[2026-12-22T17:44:02.698Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:44:02.698Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:44:02.699Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:44:02.699Z] Cycle complete: agents finished run.
+[2026-12-22T17:45:02.700Z] Nightshift starting cycle 124 of 360
+[2026-12-22T17:45:02.700Z] Scout & Triage: Starting cycle
+[2026-12-22T17:45:04.487Z] Quality Gate status: ERROR
+[2026-12-22T17:45:04.487Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:45:04.488Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:45:04.488Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:45:04.488Z] Cycle complete: agents finished run.
+[2026-12-22T17:46:04.489Z] Nightshift starting cycle 125 of 360
+[2026-12-22T17:46:04.489Z] Scout & Triage: Starting cycle
+[2026-12-22T17:46:05.994Z] Quality Gate status: ERROR
+[2026-12-22T17:46:05.994Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:46:05.994Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:46:05.995Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:46:05.995Z] Cycle complete: agents finished run.
+[2026-12-22T17:47:05.997Z] Nightshift starting cycle 126 of 360
+[2026-12-22T17:47:05.997Z] Scout & Triage: Starting cycle
+[2026-12-22T17:47:06.813Z] Quality Gate status: ERROR
+[2026-12-22T17:47:06.813Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:47:06.813Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:47:06.813Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:47:06.814Z] Cycle complete: agents finished run.
+[2026-12-22T17:48:06.813Z] Nightshift starting cycle 127 of 360
+[2026-12-22T17:48:06.813Z] Scout & Triage: Starting cycle
+[2026-12-22T17:48:08.052Z] Quality Gate status: ERROR
+[2026-12-22T17:48:08.052Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:48:08.052Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:48:08.053Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:48:08.053Z] Cycle complete: agents finished run.
+[2026-12-22T17:49:08.053Z] Nightshift starting cycle 128 of 360
+[2026-12-22T17:49:08.053Z] Scout & Triage: Starting cycle
+[2026-12-22T17:49:09.389Z] Quality Gate status: ERROR
+[2026-12-22T17:49:09.389Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:49:09.390Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:49:09.390Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:49:09.390Z] Cycle complete: agents finished run.
+[2026-12-22T17:50:09.393Z] Nightshift starting cycle 129 of 360
+[2026-12-22T17:50:09.393Z] Scout & Triage: Starting cycle
+[2026-12-22T17:50:10.316Z] Quality Gate status: ERROR
+[2026-12-22T17:50:10.316Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:50:10.316Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:50:10.317Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:50:10.317Z] Cycle complete: agents finished run.
+[2026-12-22T17:51:10.317Z] Nightshift starting cycle 130 of 360
+[2026-12-22T17:51:10.318Z] Scout & Triage: Starting cycle
+[2026-12-22T17:51:12.478Z] Quality Gate status: ERROR
+[2026-12-22T17:51:12.478Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:51:12.478Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:51:12.479Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:51:12.479Z] Cycle complete: agents finished run.
+[2026-12-22T17:52:12.481Z] Nightshift starting cycle 131 of 360
+[2026-12-22T17:52:12.482Z] Scout & Triage: Starting cycle
+[2026-12-22T17:52:13.920Z] Quality Gate status: ERROR
+[2026-12-22T17:52:13.920Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:52:13.921Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:52:13.921Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:52:13.922Z] Cycle complete: agents finished run.
+[2026-12-22T17:53:13.923Z] Nightshift starting cycle 132 of 360
+[2026-12-22T17:53:13.923Z] Scout & Triage: Starting cycle
+[2026-12-22T17:53:15.569Z] Quality Gate status: ERROR
+[2026-12-22T17:53:15.569Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:53:15.570Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:53:15.570Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:53:15.570Z] Cycle complete: agents finished run.
+[2026-12-22T17:54:15.570Z] Nightshift starting cycle 133 of 360
+[2026-12-22T17:54:15.570Z] Scout & Triage: Starting cycle
+[2026-12-22T17:54:16.907Z] Quality Gate status: ERROR
+[2026-12-22T17:54:16.907Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:54:16.907Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:54:16.907Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:54:16.908Z] Cycle complete: agents finished run.
+[2026-12-22T17:55:16.909Z] Nightshift starting cycle 134 of 360
+[2026-12-22T17:55:16.909Z] Scout & Triage: Starting cycle
+[2026-12-22T17:55:18.188Z] Quality Gate status: ERROR
+[2026-12-22T17:55:18.189Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:55:18.189Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:55:18.189Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:55:18.190Z] Cycle complete: agents finished run.
+[2026-12-22T17:56:18.190Z] Nightshift starting cycle 135 of 360
+[2026-12-22T17:56:18.190Z] Scout & Triage: Starting cycle
+[2026-12-22T17:56:19.683Z] Quality Gate status: ERROR
+[2026-12-22T17:56:19.683Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:56:19.683Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:56:19.683Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:56:19.684Z] Cycle complete: agents finished run.
+[2026-12-22T17:57:19.684Z] Nightshift starting cycle 136 of 360
+[2026-12-22T17:57:19.684Z] Scout & Triage: Starting cycle
+[2026-12-22T17:57:21.124Z] Quality Gate status: ERROR
+[2026-12-22T17:57:21.124Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:57:21.124Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:57:21.124Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:57:21.125Z] Cycle complete: agents finished run.
+[2026-12-22T17:58:21.125Z] Nightshift starting cycle 137 of 360
+[2026-12-22T17:58:21.125Z] Scout & Triage: Starting cycle
+[2026-12-22T17:58:22.356Z] Quality Gate status: ERROR
+[2026-12-22T17:58:22.357Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T17:58:22.357Z] Fixer & Reporter: Cycle start
+[2026-12-22T17:58:22.357Z] Fixer & Reporter: Cycle complete
+[2026-12-22T17:58:22.357Z] Cycle complete: agents finished run.
+[2026-12-22T23:40:30.351Z] Nightshift starting cycle 138 of 360
+[2026-12-22T23:40:30.352Z] Scout & Triage: Starting cycle
+[2026-12-22T23:40:31.425Z] Quality Gate status: ERROR
+[2026-12-22T23:40:31.426Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:40:31.426Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:40:31.426Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:40:31.427Z] Cycle complete: agents finished run.
+[2026-12-22T23:41:31.427Z] Nightshift starting cycle 139 of 360
+[2026-12-22T23:41:31.427Z] Scout & Triage: Starting cycle
+[2026-12-22T23:41:32.725Z] Quality Gate status: ERROR
+[2026-12-22T23:41:32.725Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:41:32.725Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:41:32.725Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:41:32.726Z] Cycle complete: agents finished run.
+[2026-12-22T23:42:32.726Z] Nightshift starting cycle 140 of 360
+[2026-12-22T23:42:32.726Z] Scout & Triage: Starting cycle
+[2026-12-22T23:42:33.962Z] Quality Gate status: ERROR
+[2026-12-22T23:42:33.962Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:42:33.962Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:42:33.962Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:42:33.963Z] Cycle complete: agents finished run.
+[2026-12-22T23:43:33.962Z] Nightshift starting cycle 141 of 360
+[2026-12-22T23:43:33.963Z] Scout & Triage: Starting cycle
+[2026-12-22T23:43:35.340Z] Quality Gate status: ERROR
+[2026-12-22T23:43:35.340Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:43:35.341Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:43:35.341Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:43:35.341Z] Cycle complete: agents finished run.
+[2026-12-22T23:44:35.344Z] Nightshift starting cycle 142 of 360
+[2026-12-22T23:44:35.344Z] Scout & Triage: Starting cycle
+[2026-12-22T23:44:37.152Z] Quality Gate status: ERROR
+[2026-12-22T23:44:37.152Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:44:37.152Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:44:37.153Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:44:37.153Z] Cycle complete: agents finished run.
+[2026-12-22T23:45:37.155Z] Nightshift starting cycle 143 of 360
+[2026-12-22T23:45:37.155Z] Scout & Triage: Starting cycle
+[2026-12-22T23:45:38.796Z] Quality Gate status: ERROR
+[2026-12-22T23:45:38.796Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:45:38.797Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:45:38.797Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:45:38.797Z] Cycle complete: agents finished run.
+[2026-12-22T23:46:38.799Z] Nightshift starting cycle 144 of 360
+[2026-12-22T23:46:38.799Z] Scout & Triage: Starting cycle
+[2026-12-22T23:46:40.238Z] Quality Gate status: ERROR
+[2026-12-22T23:46:40.238Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:46:40.238Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:46:40.239Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:46:40.239Z] Cycle complete: agents finished run.
+[2026-12-22T23:47:40.240Z] Nightshift starting cycle 145 of 360
+[2026-12-22T23:47:40.240Z] Scout & Triage: Starting cycle
+[2026-12-22T23:47:41.370Z] Quality Gate status: ERROR
+[2026-12-22T23:47:41.370Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:47:41.370Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:47:41.370Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:47:41.371Z] Cycle complete: agents finished run.
+[2026-12-22T23:48:41.372Z] Nightshift starting cycle 146 of 360
+[2026-12-22T23:48:41.372Z] Scout & Triage: Starting cycle
+[2026-12-22T23:48:42.827Z] Quality Gate status: ERROR
+[2026-12-22T23:48:42.827Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:48:42.827Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:48:42.827Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:48:42.828Z] Cycle complete: agents finished run.
+[2026-12-22T23:49:42.828Z] Nightshift starting cycle 147 of 360
+[2026-12-22T23:49:42.828Z] Scout & Triage: Starting cycle
+[2026-12-22T23:49:44.150Z] Quality Gate status: ERROR
+[2026-12-22T23:49:44.150Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:49:44.151Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:49:44.151Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:49:44.151Z] Cycle complete: agents finished run.
+[2026-12-22T23:50:44.152Z] Nightshift starting cycle 148 of 360
+[2026-12-22T23:50:44.153Z] Scout & Triage: Starting cycle
+[2026-12-22T23:50:45.188Z] Quality Gate status: ERROR
+[2026-12-22T23:50:45.188Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:50:45.189Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:50:45.189Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:50:45.189Z] Cycle complete: agents finished run.
+[2026-12-22T23:51:45.190Z] Nightshift starting cycle 149 of 360
+[2026-12-22T23:51:45.191Z] Scout & Triage: Starting cycle
+[2026-12-22T23:51:46.520Z] Quality Gate status: ERROR
+[2026-12-22T23:51:46.520Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:51:46.521Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:51:46.521Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:51:46.522Z] Cycle complete: agents finished run.
+[2026-12-22T23:52:46.523Z] Nightshift starting cycle 150 of 360
+[2026-12-22T23:52:46.523Z] Scout & Triage: Starting cycle
+[2026-12-22T23:52:47.962Z] Quality Gate status: ERROR
+[2026-12-22T23:52:47.962Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:52:47.962Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:52:47.962Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:52:47.963Z] Cycle complete: agents finished run.
+[2026-12-22T23:53:47.963Z] Nightshift starting cycle 151 of 360
+[2026-12-22T23:53:47.964Z] Scout & Triage: Starting cycle
+[2026-12-22T23:53:49.400Z] Quality Gate status: ERROR
+[2026-12-22T23:53:49.400Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:53:49.400Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:53:49.401Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:53:49.401Z] Cycle complete: agents finished run.
+[2026-12-22T23:54:49.401Z] Nightshift starting cycle 152 of 360
+[2026-12-22T23:54:49.402Z] Scout & Triage: Starting cycle
+[2026-12-22T23:54:50.844Z] Quality Gate status: ERROR
+[2026-12-22T23:54:50.844Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:54:50.844Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:54:50.844Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:54:50.845Z] Cycle complete: agents finished run.
+[2026-12-22T23:55:50.846Z] Nightshift starting cycle 153 of 360
+[2026-12-22T23:55:50.846Z] Scout & Triage: Starting cycle
+[2026-12-22T23:55:52.281Z] Quality Gate status: ERROR
+[2026-12-22T23:55:52.281Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-22T23:55:52.281Z] Fixer & Reporter: Cycle start
+[2026-12-22T23:55:52.281Z] Fixer & Reporter: Cycle complete
+[2026-12-22T23:55:52.282Z] Cycle complete: agents finished run.
+[2026-12-23T02:16:27.131Z] Nightshift starting cycle 154 of 360
+[2026-12-23T02:16:27.132Z] Scout & Triage: Starting cycle
+[2026-12-23T02:16:29.068Z] Quality Gate status: ERROR
+[2026-12-23T02:16:29.068Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-23T02:16:29.069Z] Fixer & Reporter: Cycle start
+[2026-12-23T02:16:29.069Z] Fixer & Reporter: Cycle complete
+[2026-12-23T02:16:29.069Z] Cycle complete: agents finished run.
+[2026-12-23T02:17:29.070Z] Nightshift starting cycle 155 of 360
+[2026-12-23T02:17:29.070Z] Scout & Triage: Starting cycle
+[2026-12-23T02:17:39.561Z] Error in nightshift run: fetch failed
+[2026-12-23T02:18:39.621Z] Nightshift starting cycle 156 of 360
+[2026-12-23T02:18:39.621Z] Scout & Triage: Starting cycle
+[2026-12-23T02:18:50.112Z] Error in nightshift run: fetch failed
+[2026-12-23T02:19:50.170Z] Nightshift starting cycle 157 of 360
+[2026-12-23T02:19:50.170Z] Scout & Triage: Starting cycle
+[2026-12-23T02:19:52.150Z] Quality Gate status: ERROR
+[2026-12-23T02:19:52.150Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-23T02:19:52.150Z] Fixer & Reporter: Cycle start
+[2026-12-23T02:19:52.150Z] Fixer & Reporter: Cycle complete
+[2026-12-23T02:19:52.151Z] Cycle complete: agents finished run.
+[2026-12-23T02:20:17.111Z] Nightshift received SIGTERM. Exiting immediately.
+[2026-12-23T02:20:17.111Z] Nightshift exiting.
+[2026-12-23T03:25:40.499Z] Nightshift exiting.
+[2026-12-23T03:25:50.751Z] Nightshift exiting.
+[2026-12-23T03:25:50.754Z] Test message
+[2026-12-23T03:35:03.566Z] Nightshift starting cycle 1 of 24
+[2026-12-23T03:35:03.566Z] Scout & Triage: Starting cycle
+[2026-12-23T03:35:03.582Z] Test message
+[2026-12-23T03:35:03.583Z] Fixer & Reporter: Cycle start
+[2026-12-23T03:35:03.583Z] Starting fix for test1
+[2026-12-23T03:35:03.584Z] Remediation for test1: Patch for test1 [A] - 
+[2026-12-23T03:35:03.623Z] Fixed test1
+[2026-12-23T03:35:03.624Z] Fixer & Reporter: Cycle complete
+[2026-12-23T03:35:03.625Z] Scout & Triage: Starting cycle
+[2026-12-23T03:35:03.625Z] Triaged issue i1: auto-fixable
+[2026-12-23T03:35:03.625Z] Triaged issue i2: needs-human
+[2026-12-23T03:35:03.626Z] Quality Gate fetch error: Failed to fetch Quality Gate: Test Gate Error
+[2026-12-23T03:35:03.626Z] Scout & Triage: Added 2 new items. Cycle complete.
+[2026-12-23T03:35:22.808Z] Nightshift starting cycle 1 of 24
+[2026-12-23T03:35:22.809Z] Scout & Triage: Starting cycle
+[2026-12-23T03:35:22.822Z] Test message
+[2026-12-23T03:35:22.822Z] Fixer & Reporter: Cycle start
+[2026-12-23T03:35:22.823Z] Starting fix for test1
+[2026-12-23T03:35:22.823Z] Remediation for test1: Patch for test1 [A] - 
+[2026-12-23T03:35:22.852Z] Fixed test1
+[2026-12-23T03:35:22.852Z] Fixer & Reporter: Cycle complete
+[2026-12-23T03:35:22.853Z] Scout & Triage: Starting cycle
+[2026-12-23T03:35:22.853Z] Triaged issue i1: auto-fixable
+[2026-12-23T03:35:22.853Z] Triaged issue i2: needs-human
+[2026-12-23T03:35:22.853Z] Quality Gate fetch error: Failed to fetch Quality Gate: Test Gate Error
+[2026-12-23T03:35:22.853Z] Scout & Triage: Added 2 new items. Cycle complete.
+[2026-12-23T03:35:22.860Z] Error in nightshift run: fetch failed
+[2026-12-23T03:40:22.960Z] Nightshift starting cycle 2 of 24
+[2026-12-23T03:40:22.960Z] Scout & Triage: Starting cycle
+[2026-12-23T03:40:22.961Z] Quality Gate fetch error: Failed to fetch Quality Gate: Test Gate Error
+[2026-12-23T03:40:22.961Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-23T03:40:22.961Z] Fixer & Reporter: Cycle start
+[2026-12-23T03:40:22.961Z] Starting fix for i1
+[2026-12-23T03:40:22.961Z] Remediation for i1: Patch for i1 [r1] - 
+[2026-12-23T03:40:22.996Z] Fixed i1
+[2026-12-23T03:40:22.997Z] Fixer & Reporter: Cycle complete
+[2026-12-23T03:40:22.997Z] Cycle complete: agents finished run.
+[2026-12-23T03:43:45.329Z] Nightshift starting cycle 3 of 24
+[2026-12-23T03:43:45.329Z] Scout & Triage: Starting cycle
+[2026-12-23T03:43:45.340Z] Test message
+[2026-12-23T03:43:45.340Z] Fixer & Reporter: Cycle start
+[2026-12-23T03:43:45.341Z] Starting fix for test1
+[2026-12-23T03:43:45.341Z] Remediation for test1: Patch for test1 [A] - 
+[2026-12-23T03:43:45.367Z] Fixed test1
+[2026-12-23T03:43:45.367Z] Fixer & Reporter: Cycle complete
+[2026-12-23T03:43:45.368Z] Scout & Triage: Starting cycle
+[2026-12-23T03:43:45.368Z] Triaged issue i1: auto-fixable
+[2026-12-23T03:43:45.368Z] Triaged issue i2: needs-human
+[2026-12-23T03:43:45.368Z] Quality Gate fetch error: Failed to fetch Quality Gate: Test Gate Error
+[2026-12-23T03:43:45.368Z] Scout & Triage: Added 2 new items. Cycle complete.
+[2026-12-23T03:44:47.315Z] Nightshift starting cycle 1 of 24
+[2026-12-23T03:44:47.315Z] Scout & Triage: Starting cycle
+[2026-12-23T03:44:47.326Z] Test message
+[2026-12-23T03:44:47.326Z] Fixer & Reporter: Cycle start
+[2026-12-23T03:44:47.327Z] Starting fix for test1
+[2026-12-23T03:44:47.327Z] Remediation for test1: Patch for test1 [A] - 
+[2026-12-23T03:44:47.353Z] Fixed test1
+[2026-12-23T03:44:47.353Z] Fixer & Reporter: Cycle complete
+[2026-12-23T03:44:47.354Z] Scout & Triage: Starting cycle
+[2026-12-23T03:44:47.354Z] Triaged issue i1: auto-fixable
+[2026-12-23T03:44:47.354Z] Triaged issue i2: needs-human
+[2026-12-23T03:44:47.354Z] Quality Gate fetch error: Failed to fetch Quality Gate: Test Gate Error
+[2026-12-23T03:44:47.354Z] Scout & Triage: Added 2 new items. Cycle complete.
+[2026-12-23T03:44:51.585Z] Triaged issue AaKek1gwZii3LOorjhFW: auto-fixable
+[2026-12-23T03:44:51.585Z] Triaged issue AaKek1gwZii3LOorjhFX: auto-fixable
+[2026-12-23T03:44:51.586Z] Quality Gate fetch error: Failed to fetch Quality Gate: Test Gate Error
+[2026-12-23T03:44:51.586Z] Scout & Triage: Added 2 new items. Cycle complete.
+[2026-12-23T03:44:51.586Z] Fixer & Reporter: Cycle start
+[2026-12-23T03:44:51.586Z] Starting fix for i1
+[2026-12-23T03:44:51.586Z] Remediation for i1: Patch for i1 [r1] - 
+[2026-12-23T03:44:51.614Z] Fixed i1
+[2026-12-23T03:44:51.614Z] Fixer & Reporter: Cycle complete
+[2026-12-23T03:44:51.615Z] Cycle complete: agents finished run.
+[2026-12-23T03:45:23.097Z] Nightshift starting cycle 3 of 24
+[2026-12-23T03:45:23.097Z] Scout & Triage: Starting cycle
+[2026-12-23T03:45:23.098Z] Quality Gate fetch error: Failed to fetch Quality Gate: Test Gate Error
+[2026-12-23T03:45:23.098Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-23T03:45:23.098Z] Fixer & Reporter: Cycle start
+[2026-12-23T03:45:23.098Z] Starting fix for AaKek1gwZii3LOorjhFW
+[2026-12-23T03:45:23.098Z] Remediation for AaKek1gwZii3LOorjhFW: Patch for AaKek1gwZii3LOorjhFW [javascript:S7773] - Prefer `Number.parseInt` over `parseInt`.
+[2026-12-23T03:45:23.131Z] Fixed AaKek1gwZii3LOorjhFW
+[2026-12-23T03:45:23.132Z] Fixer & Reporter: Cycle complete
+[2026-12-23T03:45:23.132Z] Cycle complete: agents finished run.
+[2026-12-23T03:50:23.188Z] Nightshift starting cycle 4 of 24
+[2026-12-23T03:50:23.188Z] Scout & Triage: Starting cycle
+[2026-12-23T03:50:23.189Z] Quality Gate fetch error: Failed to fetch Quality Gate: Test Gate Error
+[2026-12-23T03:50:23.189Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-23T03:50:23.189Z] Fixer & Reporter: Cycle start
+[2026-12-23T03:50:23.189Z] Starting fix for AaKek1gwZii3LOorjhFX
+[2026-12-23T03:50:23.189Z] Remediation for AaKek1gwZii3LOorjhFX: Patch for AaKek1gwZii3LOorjhFX [javascript:S7773] - Prefer `Number.parseInt` over `parseInt`.
+[2026-12-23T03:50:23.223Z] Fixed AaKek1gwZii3LOorjhFX
+[2026-12-23T03:50:23.223Z] Fixer & Reporter: Cycle complete
+[2026-12-23T03:50:23.223Z] Cycle complete: agents finished run.
+[2026-12-23T03:55:23.243Z] Nightshift starting cycle 5 of 24
+[2026-12-23T03:55:23.244Z] Scout & Triage: Starting cycle
+[2026-12-23T03:55:23.245Z] Quality Gate fetch error: Failed to fetch Quality Gate: Test Gate Error
+[2026-12-23T03:55:23.245Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-23T03:55:23.245Z] Fixer & Reporter: Cycle start
+[2026-12-23T03:55:23.245Z] Fixer & Reporter: Cycle complete
+[2026-12-23T03:55:23.245Z] Cycle complete: agents finished run.
+[2026-12-23T04:00:23.345Z] Nightshift starting cycle 6 of 24
+[2026-12-23T04:00:23.345Z] Scout & Triage: Starting cycle
+[2026-12-23T04:00:23.346Z] Quality Gate fetch error: Failed to fetch Quality Gate: Test Gate Error
+[2026-12-23T04:00:23.346Z] Scout & Triage: Added 0 new items. Cycle complete.
+[2026-12-23T04:00:23.346Z] Fixer & Reporter: Cycle start
+[2026-12-23T04:00:23.346Z] Fixer & Reporter: Cycle complete
+[2026-12-23T04:00:23.346Z] Cycle complete: agents finished run.

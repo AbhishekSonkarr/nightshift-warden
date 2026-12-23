@@ -4,11 +4,12 @@ import fixerAndReporter from './agents/fixerAndReporter.js';
 import { logEvent } from './agents/helpers/logger.js';
 
 import process from 'process';
+import { pathToFileURL } from 'url';
 import { loadCheckpoint, saveCheckpoint } from './agents/helpers/checkpoint.js';
 
-async function main() {
-  const shiftHours = parseInt(process.env.SHIFT_TARGET_HOURS ?? 6, 10);
-  const intervalMs = parseInt(process.env.SHIFT_INTERVAL_MS ?? 60000, 10);
+export async function main() {
+  const shiftHours = Number.parseInt(process.env.SHIFT_TARGET_HOURS ?? 6, 10);
+  const intervalMs = Number.parseInt(process.env.SHIFT_INTERVAL_MS ?? 60000, 10);
   const cycles = Math.ceil((shiftHours * 60 * 60 * 1000) / intervalMs);
   const control = { stop: false };
 
@@ -63,7 +64,9 @@ async function main() {
   logEvent('Nightshift exiting.');
 }
 
-main().catch(err => {
-  logEvent('Fatal error: ' + err.message);
-  process.exitCode = 1;
-});
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch(err => {
+    logEvent('Fatal error: ' + err.message);
+    process.exitCode = 1;
+  });
+}

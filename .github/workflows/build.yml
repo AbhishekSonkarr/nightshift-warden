@@ -29,6 +29,9 @@ jobs:
       - name: Syntax check
         run: npm run check
 
+      - name: Run tests
+        run: npm test
+
       - name: Cache SonarQube packages
         uses: actions/cache@v4
         with:

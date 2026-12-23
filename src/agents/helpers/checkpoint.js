@@ -1,12 +1,15 @@
 import fs from 'fs';
 import path from 'path';
 
-export const CHECKPOINT_PATH = process.env.STATE_FILE || path.resolve(path.dirname(new URL(import.meta.url).pathname), '../../../state/checkpoint.json');
+export function getCheckpointPath() {
+  return process.env.STATE_FILE || path.resolve(path.dirname(new URL(import.meta.url).pathname), '../../../state/checkpoint.json');
+}
 
 export function loadCheckpoint() {
+  const checkpointPath = getCheckpointPath();
   try {
-    if (!fs.existsSync(CHECKPOINT_PATH)) return { queue: [], processed: {}, in_progress: null };
-    const data = JSON.parse(fs.readFileSync(CHECKPOINT_PATH, 'utf8'));
+    if (!fs.existsSync(checkpointPath)) return { queue: [], processed: {}, in_progress: null };
+    const data = JSON.parse(fs.readFileSync(checkpointPath, 'utf8'));
     // Crash-safe: reset any lingering in_progress item to pending
     if (data.in_progress) {
       if (data.queue && Array.isArray(data.queue)) {
@@ -24,8 +27,10 @@ export function loadCheckpoint() {
 }
 
 export function saveCheckpoint(state) {
-  const tmpPath = CHECKPOINT_PATH + '.tmp';
+  const checkpointPath = getCheckpointPath();
+  fs.mkdirSync(path.dirname(checkpointPath), { recursive: true });
+  const tmpPath = checkpointPath + '.tmp';
   fs.writeFileSync(tmpPath, JSON.stringify(state, null, 2));
-  fs.renameSync(tmpPath, CHECKPOINT_PATH); // atomic replace
+  fs.renameSync(tmpPath, checkpointPath); // atomic replace
 }
 
