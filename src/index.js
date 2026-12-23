@@ -10,7 +10,7 @@ async function main() {
   const shiftHours = parseInt(process.env.SHIFT_TARGET_HOURS ?? 6, 10);
   const intervalMs = parseInt(process.env.SHIFT_INTERVAL_MS ?? 60000, 10);
   const cycles = Math.ceil((shiftHours * 60 * 60 * 1000) / intervalMs);
-  let stop = false;
+  const control = { stop: false };
 
   // Load cycleCount from checkpoint file
   let state = loadCheckpoint();
@@ -33,13 +33,13 @@ async function main() {
 
   function sigHandler(signal) {
     logEvent(`Nightshift received ${signal}. Exiting immediately.`);
-    stop = true;
+    control.stop = true;
     cancelSleep();
   }
   process.on('SIGINT', sigHandler);
   process.on('SIGTERM', sigHandler);
 
-  for (let i = cycleCount; i < cycles && !stop; i++) {
+  for (let i = cycleCount; i < cycles && !control.stop; i++) {
     logEvent(`Nightshift starting cycle ${i + 1} of ${cycles}`);
     try {
       await scoutAndTriage();
@@ -51,7 +51,7 @@ async function main() {
       logEvent('Error in nightshift run: ' + e.message);
       process.exitCode = 1;
     }
-    if (!stop && i < cycles - 1) {
+    if (!control.stop && i < cycles - 1) {
       await new Promise(resolve => {
         sleepTimer = setTimeout(resolve, intervalMs);
         sleepResolve = resolve;
@@ -63,4 +63,7 @@ async function main() {
   logEvent('Nightshift exiting.');
 }
 
-main();
+main().catch(err => {
+  logEvent('Fatal error: ' + err.message);
+  process.exitCode = 1;
+});

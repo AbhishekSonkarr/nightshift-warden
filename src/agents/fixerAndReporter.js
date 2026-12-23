@@ -1,8 +1,7 @@
-import { AgentWorkflowRunner } from '@future-agi/omega-core';
 import { logEvent } from './helpers/logger.js';
 import { loadCheckpoint, saveCheckpoint } from './helpers/checkpoint.js';
 import fs from 'fs';
-import { execSync } from 'child_process';
+import { execFileSync } from 'child_process';
 
 // Generate a remediation diff/patch (mock implementation)
 function generateFix(queueItem) {
@@ -11,20 +10,38 @@ function generateFix(queueItem) {
 }
 
 // Write a Markdown morning report
-function updateMorningReport(outcome) {
+function updateMorningReport() {
+  const checkpoint = loadCheckpoint();
   const file = process.env.MORNING_REPORT_FILE || 'reports/morning-report.md';
-  const lines = [
-    `# Morning Report`,
-    '',
-    `**Fixed:** ${outcome.fixed.length ? outcome.fixed.join(', ') : 'None'}`,
-    `**Failed:** ${outcome.failed.length ? outcome.failed.join(', ') : 'None'}`,
-    `**Needs Human:** ${outcome.human.length ? outcome.human.join(', ') : 'None'}`
-  ];
-  fs.writeFileSync(file, lines.join('\n'), 'utf8');
+  const processed = checkpoint.processed || {};
+  const queue = checkpoint.queue || [];
+  const cycleCount = checkpoint.cycleCount || 0;
+
+  const fixed = Object.entries(processed)
+    .filter(([k, v]) => v.status === 'fixed')
+    .map(([k, v]) => ({ key: k, ...v }));
+  const failed = Object.entries(processed)
+    .filter(([k, v]) => v.status === 'failed')
+    .map(([k, v]) => ({ key: k, ...v }));
+  const needsHuman = queue.filter(q => (!q.auto_fix || q.notes === 'needs-human') && q.status === 'pending');
+
+  let md = `# Morning Report\n\n`;
+  md += `**Total Cycles:** ${cycleCount}\n\n`;
+  md += `## Fixed (${fixed.length})\n`;
+  md += fixed.length ? fixed.map(i => `- ${i.key}: ${i.status} (${i.fixedAt || 'completed'})`).join('\n') : 'None';
+  md += '\n\n';
+  md += `## Failed (${failed.length})\n`;
+  md += failed.length ? failed.map(i => `- ${i.key}: ${i.status} (${i.fixedAt || 'completed'})`).join('\n') : 'None';
+  md += '\n\n';
+  md += `## Needs Human (${needsHuman.length})\n`;
+  md += needsHuman.length ? needsHuman.map(i => `- ${i.key}: ${i.rule} — ${i.message}`).join('\n') : 'None';
+  md += '\n';
+  fs.writeFileSync(file, md, 'utf8');
 }
 
+
 export default async function fixerAndReporter() {
-  const runner = new AgentWorkflowRunner();
+  // AgentWorkflowRunner was unused; removed.
   logEvent('Fixer & Reporter: Cycle start');
   // ... (rest of function)
 
@@ -47,7 +64,7 @@ export default async function fixerAndReporter() {
       // (In actual app, apply remediation/patch to affected component)
       // For now, just log it
       logEvent(`Remediation for ${in_progress.key}: ${remediation}`);
-      execSync('npm run check', { stdio: 'inherit' });
+      execFileSync(process.execPath, ['--check', 'src/index.js'], { stdio: 'inherit' });
       in_progress.status = 'fixed';
       fixed.push(in_progress.key);
       logEvent(`Fixed ${in_progress.key}`);
@@ -70,7 +87,7 @@ export default async function fixerAndReporter() {
 
   // Summarize not-autofixables for human attention
   queue.filter(q => q.status === 'pending' && !q.auto_fix).forEach(item => human.push(item.key));
-  updateMorningReport({ fixed, failed, human });
+  updateMorningReport();
   logEvent('Fixer & Reporter: Cycle complete');
 }
 
